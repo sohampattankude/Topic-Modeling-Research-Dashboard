@@ -1,0 +1,20 @@
+# Ignore Python virtual environments
+venv/
+topic_env/
+.env
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Gensim data
+.gensim-data/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
