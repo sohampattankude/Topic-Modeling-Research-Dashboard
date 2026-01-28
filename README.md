@@ -24,6 +24,11 @@ nltk.download('wordnet')
 nltk.download('omw-1.4')
 ```
 
+### Step 2.1: Download GloVe Embeddings
+**Note:** The GloVe file is too large for GitHub. Download it manually from:
+https://nlp.stanford.edu/projects/glove/
+Place `glove.6B.100d.txt` in the project folder after downloading.
+
 ### Step 3: Run the Dashboard
 ```bash
 python topic_modeling_dashboard.py
